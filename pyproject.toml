@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "habits-project"
+version = "0.1.0"
+description = ""
+authors = ["«Artyom» <«lzspector@mail.ru»>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.14"
+django = "^6.1.4"
+djangorestframework = "^3.18.3"
+djangorestframework-simplejwt = "^5.5.1"
+django-cors-headers = "^4.9.0"
+drf-spectacular = "^0.30.0"
+celery = "^5.7.0"
+redis = "^8.2.0"
+requests = "^2.34.2"
+python-dotenv = "^1.2.4"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "flake8 (>=7.5.0,<8.0.0)",
+    "coverage (>=7.18.0,<8.0.0)"
+]
