@@ -1,7 +1,7 @@
 from django.core.exceptions import ValidationError
 from rest_framework import serializers
 
-from .models import Habit, validate_habit
+from .models import Habit
 
 
 class HabitSerializer(serializers.ModelSerializer):
