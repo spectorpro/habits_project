@@ -66,7 +66,7 @@ jobs:
           username: ${{ secrets.SSH_USER }}
           key: ${{ secrets.SSH_KEY }}
           script: |
-            cd /var/www/habits_project
+            cd /home/spector/habits_project
             git pull origin develop
             docker compose down
             docker compose up -d --build
