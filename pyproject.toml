@@ -1,6 +1,7 @@
 [tool.poetry]
 name = "habits-project"
 version = "0.1.0"
+package-mode = false
 description = ""
 authors = ["«Artyom» <«lzspector@mail.ru»>"]
 readme = "README.md"
@@ -16,7 +17,9 @@ celery = "^5.7.0"
 redis = "^8.2.0"
 requests = "^2.34.2"
 python-dotenv = "^1.2.4"
-
+packaging = "^26.4"
+psycopg2-binary = "^2.9.13"
+gunicorn = "^23.0.0"
 
 [build-system]
 requires = ["poetry-core"]
@@ -24,6 +27,5 @@ build-backend = "poetry.core.masonry.api"
 
 [dependency-groups]
 dev = [
-    "flake8 (>=7.5.0,<8.0.0)",
-    "coverage (>=7.18.0,<8.0.0)"
+    "flake8>=7.1.1,<8.0.0",
 ]
